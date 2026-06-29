@@ -1,0 +1,66 @@
+canonical_identifier: bkk:krp/KR3ei004/v1
+canonical_location: https://kanripo.org/bkk/KR3ei004/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 婦科問答
+  identifiers:
+    krp: KR3ei004
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei004.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei004_000.yaml, hash: 'sha256:3672ff0cfcc6ae2ab9459f743a59802c263efaa9b06648e9979d02c4274f4fb5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei004_000.markers.yaml, hash: 'sha256:c4f5c11f271d2529ffab48dd41c75f9ac8109a71bd443906857fa86650531204'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei004_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 1756
+  label: 經症十八問
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei004_jc_000-d3.h1s1
+    span:
+    - body
+    - 1756
+    - 3914
+  label: 胎前三十四問
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei004_jc_000-d4.h1s1
+    span:
+    - body
+    - 3914
+    - 5584
+  label: 產後三十四問
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei004_jc_000-d5.h1s1
+    span:
+    - body
+    - 5584
+    - 7497
+  label: 雜症四十三問
+  type: section
+  level: 1
+hash: sha256:2ceb9457a8274458b2df672afc2bca7a9ef09de2a6edea0a5cb2f83d3539c85c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
