@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei004/v1
 canonical_location: https://kanripo.org/bkk/KR3ei004/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 婦科問答
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei004_000.yaml, hash: 'sha256:18fad8c4ef3b11b9675313e6fb0582a1173484f508553c910dd54c40b81a7a82'}
+  - {seq: 0, filename: KR3ei004_000.yaml, hash: 'sha256:eeea5e100e527cb32dbecf9f499cc6989777dd442f533ca42da7019b6cf4f3b0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei004_000.markers.yaml, hash: 'sha256:0a9b6e4045f8a4110e2327cf47f60222954ba2d8f91fbcb2841681f8aac3adb9'}
+  - {seq: 0, role: markers, filename: assets/KR3ei004_000.markers.yaml, hash: 'sha256:f425dac51c2ccc71fb56676fb86cf6b41b67271c6045bdcc90c7ad0ff961fc0d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -60,4 +60,7 @@ table_of_contents:
   label: 雜症四十三問
   type: section
   level: 1
-hash: sha256:893a9c379c1e1e55024eb74ec1c09200921da7c54ab3e9998fe5e776bf554ec7
+hash: sha256:c40acb69b02f40feaf186aa49bf51cb7240b3ee2bce6e49ad8858cf3c2ea893e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
