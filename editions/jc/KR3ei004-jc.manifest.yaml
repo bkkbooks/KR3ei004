@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ei004_000-jc.yaml, hash: 'sha256:18fad8c4ef3b11b9675313e6fb0582a1173484f508553c910dd54c40b81a7a82'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei004_000-jc.markers.yaml, hash: 'sha256:1780faaa9db40762182435f246e62fe818296583e3afe3611f193430b10acbe1'}
+  - {seq: 0, role: markers, filename: assets/KR3ei004_000-jc.markers.yaml, hash: 'sha256:6d13f686f516210a57d0b361f5ce6920b3af62e50936bd59f288e334bc760c2e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -60,4 +60,4 @@ table_of_contents:
   label: 雜症四十三問
   type: section
   level: 1
-hash: sha256:0b8a55a7201bf006473b044b08453aa8c49542327b312d759d413ba5cd19c275
+hash: sha256:0c98d005c1050a702b6c6296e7efb9fde0f2e5c5046f3a7d608c7b8025492388
